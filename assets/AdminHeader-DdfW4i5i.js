@@ -1,0 +1,1 @@
+import{T as e}from"./index-BUn6Okvn.js";var t=e();function n({title:e,children:n}){return(0,t.jsxs)(`div`,{className:`mb-8 flex flex-wrap items-center justify-between gap-4`,children:[(0,t.jsx)(`h1`,{className:`titulo-2 text-3xl md:text-4xl`,children:e}),n]})}export{n as t};

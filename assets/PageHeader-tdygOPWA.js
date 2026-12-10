@@ -1,0 +1,1 @@
+import{T as e}from"./index-BUn6Okvn.js";var t=e();function n({title:e,children:n}){return(0,t.jsxs)(`div`,{className:`faixa pt-14 pb-10 md:pt-24 md:pb-16`,children:[(0,t.jsx)(`h1`,{className:`titulo-1 max-w-[18ch]`,children:e}),n&&(0,t.jsx)(`div`,{className:`mt-6 max-w-[58ch] text-lg text-cinza`,children:n})]})}export{n as t};

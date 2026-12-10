@@ -1,0 +1,1 @@
+var e=class extends Error{constructor(){super(`Esse horário acabou de ser ocupado. Escolha outro.`),this.name=`SlotTakenError`}},t=class extends Error{constructor(e){super(e),this.name=`UserFacingError`}};export{t as n,e as t};

@@ -1,0 +1,37 @@
+{
+  "id": "/",
+  "name": "Pente Zero Barbearia",
+  "short_name": "Pente Zero",
+  "description": "Escolha o corte, consulte o Barber AI e agende seu horário.",
+  "lang": "pt-BR",
+  "dir": "ltr",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#000000",
+  "theme_color": "#000000",
+  "categories": ["lifestyle", "business"],
+  "icons": [
+    { "src": "/icones/icone-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/icones/icone-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/icones/icone-maskable-192.png", "sizes": "192x192", "type": "image/png", "purpose": "maskable" },
+    { "src": "/icones/icone-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    {
+      "name": "Agendar horário",
+      "url": "/agendar",
+      "icons": [{ "src": "/icones/icone-192.png", "sizes": "192x192", "type": "image/png" }]
+    },
+    {
+      "name": "Barber AI",
+      "url": "/barber-ai",
+      "icons": [{ "src": "/icones/icone-192.png", "sizes": "192x192", "type": "image/png" }]
+    },
+    {
+      "name": "Cortes",
+      "url": "/cortes",
+      "icons": [{ "src": "/icones/icone-192.png", "sizes": "192x192", "type": "image/png" }]
+    }
+  ]
+}

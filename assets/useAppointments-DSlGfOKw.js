@@ -1,0 +1,1 @@
+import{r as e}from"./rolldown-runtime-BLXQ4ufn.js";import{G as t,c as n,l as r,u as i}from"./index-BUn6Okvn.js";var a=e(t(),1);function o(){let{version:e}=r(),t=(0,a.useCallback)(async()=>(await i()).listAppointments(),[e]);return n(t)}export{o as t};

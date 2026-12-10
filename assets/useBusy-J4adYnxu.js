@@ -1,0 +1,1 @@
+import{r as e}from"./rolldown-runtime-BLXQ4ufn.js";import{C as t,G as n,c as r,f as i,l as a,u as o,x as s}from"./index-BUn6Okvn.js";var c=e(n(),1);function l(){let{version:e}=a(),n=(0,c.useCallback)(async()=>{let e=s(t.timeZone).date;return(await o()).getBusy(e,i(e,30))},[e]);return r(n)}export{l as t};

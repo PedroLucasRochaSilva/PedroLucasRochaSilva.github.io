@@ -1,0 +1,1 @@
+var e=[{value:`baixa`,label:`Uma vez por mês`},{value:`média`,label:`A cada 2 ou 3 semanas`},{value:`alta`,label:`Toda semana ou quase`}],t=[{value:`curto`,label:`Curto`},{value:`médio`,label:`Médio`},{value:`longo`,label:`Longo`}],n=[{value:`clássico`,label:`Clássico`},{value:`atual`,label:`Atual`},{value:`marcante`,label:`Marcante`}];export{t as n,e as r,n as t};
